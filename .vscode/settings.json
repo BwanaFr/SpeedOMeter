@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "format": "cpp",
+        "thread": "cpp",
+        "random": "cpp"
+    }
+}
